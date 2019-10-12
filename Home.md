@@ -10,7 +10,7 @@ XQueries:
 
 # Statistics on Vanessa Gorman's Greek treebank collection, 2019-10-12+02:00
 
-As produced by GrcTBStatsGeneral.xq.
+As produced by [GrcTBStatsGeneral.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/GrcTBStatsGeneral.xq).
 
 
 Texts (documents): 132
@@ -25,7 +25,7 @@ Ellipses (words originally omitted, added for analysis): 7133
 
 Words with missing or undefined annotations: 8800
 
-# Sentences (S) grouped by word count (W), in descending order
+## Sentences (S) grouped by word count (W), in descending order
 
 S | W
  ---- | ---- 
