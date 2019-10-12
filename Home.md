@@ -5,8 +5,8 @@ The XML database uses linguistic annotations from [Vanessa Gorman's](https://his
 ## Create databases
 
 XQueries: 
-1. createGrcTBG.xq -- create from local cloned repository of Vanessa Gorman's treebanks
-2. createGrcTBGfromGit.xq and createGrcTBGpull.xq -- pull treebank files directly from Vanessa Gorman's Github repository
+1. [createGrcTBG.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/createGrcTBG.xq) -- create from local cloned repository of Vanessa Gorman's treebanks
+2. [createGrcTBGpull.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/createGrcTBGpull.xq) and [populateGrcTBGfromGit.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/populateGrcTBGfromGit.xq) -- pull treebank files directly from Vanessa Gorman's Github repository
 
 # Statistics on Vanessa Gorman's Greek treebank collection, 2019-10-12+02:00
 
@@ -23,7 +23,7 @@ Words excluding punctuation marks: 478574
 
 Ellipses (words originally omitted, added for analysis): 7133
 
-Words with missing or undefined annotations: 8494
+Words with missing or undefined annotations: 8800
 
 # Sentences (S) grouped by word count (W), in descending order
 
