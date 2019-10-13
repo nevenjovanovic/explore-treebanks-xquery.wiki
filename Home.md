@@ -173,3 +173,7 @@ S | W
 78 | 3
 81 | 2
 8 | 1
+
+# Statistics on syntactic relations
+
+See results on a separate [page](StatsRelations.md)
