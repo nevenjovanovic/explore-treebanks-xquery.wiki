@@ -176,4 +176,4 @@ S | W
 
 # Statistics on syntactic relations
 
-See results on a separate [page](StatsRelations.md)
+See results on a separate [page](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/StatsRelations)

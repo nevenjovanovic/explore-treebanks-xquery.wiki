@@ -1,5 +1,7 @@
 # Statistics on Vanessa Gorman's Greek treebank collection: syntactic relations, 2019-10-13+02:00
 
+Produced with [GrcTBStatsRelations-1.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/GrcTBStatsRelations-1.xq) script.
+
 Texts (documents): 132
 
 Sentences: 22308
@@ -36,7 +38,7 @@ PRED_CO | 13043
 OBJ_CO | 11236
 PNOM | 11044
 AuxC | 9728
- | 8737
+" " | 8737
 ATR_CO | 5927
 SBJ_CO | 5227
 PNOM_CO | 2757
