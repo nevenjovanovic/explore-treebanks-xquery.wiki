@@ -28,7 +28,7 @@ conjunction (c) | 35640
 adposition (r) | 33407
 pronoun (p) | 30544
 interjection (i) | 680
-- (?) | 93
+`-` (?) | 93
 numeral (m) | 48
 irregular (x) | 19
 e (?) | 9
