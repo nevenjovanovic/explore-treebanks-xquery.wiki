@@ -7,6 +7,7 @@ The XML database uses linguistic annotations from [Vanessa Gorman's](https://his
 XQueries: 
 1. [createGrcTBG.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/createGrcTBG.xq) -- create from local cloned repository of Vanessa Gorman's treebanks
 2. [createGrcTBGpull.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/createGrcTBGpull.xq) and [populateGrcTBGfromGit.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/populateGrcTBGfromGit.xq) -- pull treebank files directly from Vanessa Gorman's Github repository
+3. Other: [a list of XQuery scripts](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/XQueryScriptsList) for treebank analysis, on the example of Vanessa Gorman's collection
 
 # Statistics on Vanessa Gorman's Greek treebank collection, 2019-10-12+02:00
 
@@ -177,3 +178,7 @@ S | W
 # Statistics on syntactic relations
 
 See results on a separate [page](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/StatsRelations)
+
+# Statistics on parts of speech (POS)
+
+See results on a separate [page](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/StatsPOS)
