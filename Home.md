@@ -190,3 +190,11 @@ Which POS take on a role of a specific relation?
 XQuery script:  [FindPOStag.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/FindPOStag.xq).
 
 See the report for AuxZ, emphasizing particle:[POStagAuxZ](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/POStagAuxZ).
+
+# Lemmata by occurrence count
+
+How many lemmata, how many occurrences of each one?
+
+XQuery script: [FindLemmata.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/FindLemmata.xq)
+
+The report: [LemmataList](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/LemmataList)
