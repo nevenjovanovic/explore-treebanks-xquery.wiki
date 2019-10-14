@@ -182,3 +182,11 @@ See results on a separate [page](https://github.com/nevenjovanovic/explore-treeb
 # Statistics on parts of speech (POS)
 
 See results on a separate [page](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/StatsPOS)
+
+# Statistics on individual relations
+
+Which POS take on a role of a specific relation?
+
+XQuery script:  [FindPOStag.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/FindPOStag.xq).
+
+See the report for AuxZ, emphasizing particle:[POStagAuxZ](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/POStagAuxZ).
