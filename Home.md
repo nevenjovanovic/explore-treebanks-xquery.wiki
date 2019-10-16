@@ -191,13 +191,19 @@ XQuery script:  [FindPOStag.xq](https://github.com/nevenjovanovic/explore-treeba
 
 See the report for AuxZ, emphasizing particle:[POStagAuxZ](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/POStagAuxZ).
 
+# Count of wordforms, first 200 wordforms with frequency count
+
+XQuery script: [FindWordforms1.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/FindWordforms1.xq)
+
+Report: [WordformsList](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/WordformsList) (66,313 wordforms on 2019-10-16)
+
 # Lemmata by occurrence count
 
 How many lemmata, how many occurrences of each one?
 
 XQuery script: [FindLemmata.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/FindLemmata.xq)
 
-The report: [LemmataList](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/LemmataList)
+The report: [LemmataList](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/LemmataList) (18,056 lemmata on 2019-10-16)
 
 # A note on composed and decomposed characters in Greek Unicode
 
