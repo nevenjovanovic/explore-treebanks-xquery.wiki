@@ -198,3 +198,8 @@ How many lemmata, how many occurrences of each one?
 XQuery script: [FindLemmata.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/FindLemmata.xq)
 
 The report: [LemmataList](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/LemmataList)
+
+# A note on composed and decomposed characters in Greek Unicode
+
+A brief explanation on [difference between Unicode NFC and NFD sequences, and how to work with that in XQuery](UnicodeNFC).
+
