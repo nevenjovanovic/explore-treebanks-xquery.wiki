@@ -28,152 +28,7 @@ Words with missing or undefined annotations: 8800
 
 ## Sentences (S) grouped by word count (W), in descending order
 
-S | W
- ---- | ---- 
-1 | 208
-1 | 194
-1 | 184
-1 | 173
-1 | 155
-1 | 151
-1 | 150
-1 | 147
-1 | 146
-1 | 145
-1 | 144
-2 | 143
-1 | 137
-1 | 136
-1 | 135
-1 | 134
-1 | 131
-3 | 130
-1 | 129
-2 | 128
-1 | 127
-3 | 125
-3 | 124
-2 | 123
-3 | 122
-3 | 120
-1 | 119
-3 | 118
-1 | 116
-2 | 115
-2 | 114
-2 | 113
-2 | 112
-3 | 111
-6 | 110
-3 | 109
-2 | 108
-2 | 107
-2 | 106
-5 | 105
-2 | 104
-5 | 103
-3 | 102
-2 | 101
-2 | 100
-5 | 99
-4 | 98
-6 | 97
-3 | 96
-3 | 95
-6 | 94
-8 | 93
-12 | 92
-7 | 91
-6 | 90
-21 | 89
-11 | 88
-17 | 87
-9 | 86
-10 | 85
-11 | 84
-11 | 83
-13 | 82
-9 | 81
-15 | 80
-13 | 79
-17 | 78
-27 | 77
-12 | 76
-11 | 75
-18 | 74
-12 | 73
-25 | 72
-31 | 71
-15 | 70
-20 | 69
-27 | 68
-25 | 67
-37 | 66
-37 | 65
-33 | 64
-43 | 63
-45 | 62
-48 | 61
-52 | 60
-49 | 59
-48 | 58
-59 | 57
-58 | 56
-85 | 55
-76 | 54
-78 | 53
-88 | 52
-92 | 51
-102 | 50
-108 | 49
-122 | 48
-129 | 47
-141 | 46
-134 | 45
-134 | 44
-154 | 43
-177 | 42
-223 | 41
-200 | 40
-191 | 39
-218 | 38
-236 | 37
-262 | 36
-257 | 35
-288 | 34
-322 | 33
-334 | 32
-387 | 31
-385 | 30
-406 | 29
-467 | 28
-484 | 27
-522 | 26
-564 | 25
-583 | 24
-631 | 23
-615 | 22
-670 | 21
-665 | 20
-737 | 19
-782 | 18
-776 | 17
-802 | 16
-794 | 15
-812 | 14
-787 | 13
-774 | 12
-707 | 11
-738 | 10
-677 | 9
-611 | 8
-542 | 7
-467 | 6
-326 | 5
-241 | 4
-78 | 3
-81 | 2
-8 | 1
+See the table on [separate wiki page](SentencesByWordcount)
 
 # Statistics on syntactic relations
 
@@ -204,6 +59,22 @@ How many lemmata, how many occurrences of each one?
 XQuery script: [FindLemmata.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/FindLemmata.xq)
 
 The report: [LemmataList](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/LemmataList) (18,056 lemmata on 2019-10-16)
+
+# Statistics on syntactic trees
+
+Alpheios ALDT XML transformed into nested trees as proposed by [Bozia 2018](https://nbn-resolving.org/urn:nbn:de:bsz:15-qucosa2-319358), for easier retrieving of children and parent nodes, using script [ListToTree.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/ListToTree.xq) to populate a new database, created by [createGrcTBGTree.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/createGrcTBGTree.xq). Only sentences with existing `@head` attribute values are included.
+
+Database: `grc-tb-g-tree`
+
+Date: 2019-10-18+02:00
+
+Documents: 123
+
+Sentences: 20,830
+
+Words: 500,098
+
+See the analysis on a [separate page](StatisticsTrees).
 
 # A note on composed and decomposed characters in Greek Unicode
 
