@@ -53,7 +53,7 @@ A majority of sentences (more than 18,000 from a corpus of 20,830) has between 2
 
 Bear in mind that a sentence with two subtrees could have more than two elements; the subtrees themselves can have subtrees.
 
-In fact, we can measure how many subtrees dependent directly on the root branch out further, that is, how many have two or more subtrees (using the script [countSubtreeBranches.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/countSubtreeBranches.xq)). There are 20,091 such cases.
+In fact, we can measure how many subtrees dependent directly on the root branch out further, that is, how many have two or more subtrees (using the script [CountSubtreeBranches.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/CountSubtreeBranches.xq)). There are 20,091 such cases.
 
 ## Data
 
