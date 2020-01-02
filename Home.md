@@ -89,7 +89,7 @@ Here is a prototype of such dependency tree fragments in a reading environment (
 
 Here, as elsewhere, we have used the [treebank collection of Vanessa Gorman](https://zenodo.org/record/3596076). The texts were made available by the Perseus Digital Library.
 
-The ALDT XML was transformed by XQuery. Some jQuery was used for (very simple) highlighting functions. Lemmata are shown by the [PowerTip jQuery plugin](https://stevenbenner.github.io/jquery-powertip/).
+The ALDT XML was transformed by XQuery script [transformALDTtoHTMLwithHighlight.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/transformALDTtoHTMLwithHighlight.xq). Some jQuery was used for (very simple) highlighting functions. Lemmata are shown by the [PowerTip jQuery plugin](https://stevenbenner.github.io/jquery-powertip/). The presentation was inspired by [Christopher Blackwell's work](http://folio2.furman.edu/readingKit/).
 
 # A note on composed and decomposed characters in Greek Unicode
 
