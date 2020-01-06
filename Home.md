@@ -91,6 +91,47 @@ Here, as elsewhere, we have used the [treebank collection of Vanessa Gorman](htt
 
 The ALDT XML was transformed by XQuery script [transformALDTtoHTMLwithHighlight.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/transformALDTtoHTMLwithHighlight.xq). Some jQuery was used for (very simple) highlighting functions. Lemmata are shown by the [PowerTip jQuery plugin](https://stevenbenner.github.io/jquery-powertip/). The presentation was inspired by [Christopher Blackwell's work](http://folio2.furman.edu/readingKit/).
 
+# Testing the Cambridge Grammar of Classical Greek (2019)
+
+CGCG 26.3 Most sentences (...) contain at least a predicate (nearly
+always a finite verb) and one or more obligatory constituents that belong to that predicate; together these make up the *sentence core*.
+
+We want to test the following claims:
+
+1. Most sentences contain a predicate
+2. The predicate is nearly always a finite verb
+
+To test (1), we want to see how many sentences from the corpus (absolutely and relatively) do not contain a predicate. This is done by the [FindSentencesWithoutPRED.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/FindSentencesWithoutPRED.xq) script.
+
+There are 151 of 25,093 sentences (0.6%) without any kind of PRED function (these include `"PRED", "PNOM", "PRED_CO", "PRED_AP"`). Reading the 151 sentences themselves, new questions are opened, but that is another matter.
+
+To test (2), we retrieve all "PRED" and associated relations and analyze their `@postag` values; the script is [AnalyzePRED.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/AnalyzePRED.xq). The results are shown in the following table:
+
+POS | count | percentage
+--- | ----- | -----
+ | 1119 | 2%
+-- | 1 | 0%
+a- | 6284 | 13%
+c- | 36 | 0%
+d- | 270 | 1%
+l- | 67 | 0%
+m- | 1 | 0%
+n- | 4072 | 9%
+p- | 750 | 2%
+p1 | 68 | 0%
+p2 | 4 | 0%
+r- | 6 | 0%
+t- | 1 | 0%
+un | 1 | 0%
+v- | 1921 | 4%
+v1 | 2589 | 6%
+v2 | 1847 | 4%
+v3 | 27627 | 59%
+v_ | 158 | 0%
+x- | 1 | 0%
+
+It turns out that the finite verbs (`v1, v2, v3`) make for 70% of all predicate – which is somewhat far from "nearly always", as claimed by the CGCG.
+
 # A note on composed and decomposed characters in Greek Unicode
 
 A brief explanation on [difference between Unicode NFC and NFD sequences, and how to work with that in XQuery](UnicodeNFC).
