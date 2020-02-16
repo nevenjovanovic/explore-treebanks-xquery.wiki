@@ -9,22 +9,21 @@ XQueries:
 2. [createGrcTBGpull.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/createGrcTBGpull.xq) and [populateGrcTBGfromGit.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/populateGrcTBGfromGit.xq) -- pull treebank files directly from Vanessa Gorman's Github repository
 3. Other: [a list of XQuery scripts](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/XQueryScriptsList) for treebank analysis, on the example of Vanessa Gorman's collection
 
-# Statistics on Vanessa Gorman's Greek treebank collection, 2019-10-12+02:00
+# Statistics on Vanessa Gorman's Greek treebank collection, 2020-02-16+01:00
 
 As produced by [GrcTBStatsGeneral.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/GrcTBStatsGeneral.xq).
 
+Texts (documents): 153
 
-Texts (documents): 132
+Sentences: 25647
 
-Sentences: 22308
+Words: 601706
 
-Words: 535581
+Words excluding punctuation marks: 539062
 
-Words excluding punctuation marks: 478574
+Ellipses (words originally omitted, added for analysis): 8341
 
-Ellipses (words originally omitted, added for analysis): 7133
-
-Words with missing or undefined annotations: 8800
+Words with missing or undefined annotations: 346
 
 ## Sentences (S) grouped by word count (W), in descending order
 
@@ -60,19 +59,53 @@ XQuery script: [FindLemmata.xq](https://github.com/nevenjovanovic/explore-treeba
 
 The report: [LemmataList](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki/LemmataList) (18,056 lemmata on 2019-10-16)
 
-# Statistics on syntactic trees
+# Statistics on syntactic trees (nested trees format)
 
 Alpheios ALDT XML transformed into nested trees as proposed by [Bozia 2018](https://nbn-resolving.org/urn:nbn:de:bsz:15-qucosa2-319358), for easier retrieving of children and parent nodes, using script [ListToTree.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/ListToTree.xq) to populate a new database, created by [createGrcTBGTree.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/createGrcTBGTree.xq). Only sentences with existing `@head` attribute values are included.
 
+## Statistics on Vanessa Gorman's Greek treebank collection (nested tree format), 2020-02-16+01:00
+
 Database: `grc-tb-g-tree`
 
-Date: 2019-10-18+02:00
+Texts (documents): 140
 
-Documents: 123
+Sentences: 23696
 
-Sentences: 20,830
+Words: 559469
 
-Words: 500,098
+Words excluding punctuation marks: 501361
+
+Ellipses (words originally omitted, added for analysis): 7812
+
+Words with missing or undefined annotations: 281
+
+## Sentences (S) grouped by word count (W), in descending order
+
+S | W
+ ---- | ---- 
+1 | 33
+1 | 30
+1 | 22
+2 | 21
+4 | 19
+3 | 18
+5 | 17
+11 | 16
+14 | 15
+20 | 14
+22 | 13
+47 | 12
+59 | 11
+120 | 10
+169 | 9
+326 | 8
+539 | 7
+1079 | 6
+1950 | 5
+3540 | 4
+5732 | 3
+10025 | 2
+26 | 1
 
 See the analysis on a [separate page](StatisticsTrees).
 
@@ -103,34 +136,48 @@ We want to test the following claims:
 
 To test (1), we want to see how many sentences from the corpus (absolutely and relatively) do not contain a predicate. This is done by the [FindSentencesWithoutPRED.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/FindSentencesWithoutPRED.xq) script.
 
-There are 151 of 25,093 sentences (0.6%) without any kind of PRED function (these include `"PRED", "PNOM", "PRED_CO", "PRED_AP"`). Reading the 151 sentences themselves, new questions are opened, but that is another matter.
+There are 152 of 25,647 sentences (0.6%) without any kind of PRED function (these include `"PRED", "PNOM", "PRED_CO", "PRED_AP"`). Reading the 152 sentences themselves, new questions are opened, but that is another matter.
 
 To test (2), we retrieve all "PRED" and associated relations and analyze their `@postag` values; the script is [AnalyzePRED.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/AnalyzePRED.xq). The results are shown in the following table:
 
 POS | count | percentage
 --- | ----- | -----
- | 1119 | 2%
+(empty) | 1119 | 2%
 -- | 1 | 0%
-a- | 6284 | 13%
+a- | 6353 | 13%
 c- | 36 | 0%
-d- | 270 | 1%
+d- | 272 | 1%
 l- | 67 | 0%
 m- | 1 | 0%
-n- | 4072 | 9%
-p- | 750 | 2%
-p1 | 68 | 0%
+n- | 4121 | 9%
+p- | 759 | 2%
+p1 | 69 | 0%
 p2 | 4 | 0%
 r- | 6 | 0%
 t- | 1 | 0%
 un | 1 | 0%
-v- | 1921 | 4%
-v1 | 2589 | 6%
-v2 | 1847 | 4%
-v3 | 27627 | 59%
-v_ | 158 | 0%
+v- | 1947 | 4%
+v1 | 2623 | 6%
+v2 | 1893 | 4%
+v3 | 27847 | 59%
+v_ | 167 | 0%
 x- | 1 | 0%
 
-It turns out that the finite verbs (`v1, v2, v3`) make for 70% of all predicate – which is somewhat far from "nearly always", as claimed by the CGCG.
+
+It turns out that the finite verbs (`v1, v2, v3`) make for 69% of all predicates – which is somewhat far from "nearly always", as claimed by the CGCG.
+
+# Replicating Mambrini and Passarotti (2016)
+
+See: Francesco Mambrini and Marco Passarotti, Subject-Verb Agreement with Coordinated Subjects in Ancient Greek. In: Journal of Greek Linguistics, 16 (2016), 1, pages 87–116.
+
+## The procedure
+
+1. Find coordinated subjects
+2. Retrieve them and their predicates
+3. Compare number in verbs
+4. Get statistical information about number of verb with coordinated subjects
+
+
 
 # A note on composed and decomposed characters in Greek Unicode
 
