@@ -199,16 +199,9 @@ x- | 1 | 0%
 
 It turns out that the finite verbs (`v1, v2, v3`) make for 69% of all predicates – which is somewhat far from "nearly always", as claimed by the CGCG.
 
-# Replicating Mambrini and Passarotti (2016)
+# Repeat existing research
 
-See: Francesco Mambrini and Marco Passarotti, Subject-Verb Agreement with Coordinated Subjects in Ancient Greek. In: Journal of Greek Linguistics, 16 (2016), 1, pages 87–116.
-
-## The procedure
-
-1. Find coordinated subjects
-2. Retrieve them and their predicates
-3. Compare number in verbs
-4. Get statistical information about number of verb with coordinated subjects
+Some ideas (not realized yet) on a separate page: [RepeatResearch](RepeatResearch).
 
 # Other features
 
