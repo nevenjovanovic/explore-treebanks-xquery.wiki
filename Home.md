@@ -2,6 +2,13 @@
 
 The XML database uses linguistic annotations from [Vanessa Gorman's](https://history.unl.edu/vanessa-b-gorman) Greek treebank collection [Github repository](https://github.com/vgorman1/Greek-Dependency-Trees/tree/master/xml%20versions).
 
+Our exploration of Gorman's collection was structured around the following tasks:
+
+1. From the XML sources, create the database and get basic statistical information on the collection (such as word and sentence count, distribution of syntactic relations, lemmata and morphological categories)
+2. Transform the sources into nested XML
+3. Measure some aspects of graphs (degree of node, degree distribution, longest path)
+4. Translate rules from a traditional grammar into XQuery queries, test the rules by querying the corpus
+
 ## Create databases
 
 XQueries: 
@@ -61,7 +68,40 @@ The report: [LemmataList](https://github.com/nevenjovanovic/explore-treebanks-xq
 
 # Statistics on syntactic trees (nested trees format)
 
-Alpheios ALDT XML transformed into nested trees as proposed by [Bozia 2018](https://nbn-resolving.org/urn:nbn:de:bsz:15-qucosa2-319358), for easier retrieving of children and parent nodes, using script [ListToTree.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/ListToTree.xq) to populate a new database, created by [createGrcTBGTree.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/createGrcTBGTree.xq). Only sentences with existing `@head` attribute values are included.
+## Transform the AGLDT XML into nested trees
+
+We transform the Alpheios AGLDT XML (used in Gorman's collection) into nested trees as proposed by [Bozia 2018](https://nbn-resolving.org/urn:nbn:de:bsz:15-qucosa2-319358).
+
+The transformation enables us to easier retrieve children and parent nodes using XPath or XQuery.
+
+Use the script [ListToTree.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/ListToTree.xq) to populate a new database, created by [createGrcTBGTree.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/createGrcTBGTree.xq). Only complete graphs (i. e. those with existing `@head` attribute values) are included.
+
+A "flat" AGLDT XML of a sentence graph looks like this:
+
+```xml
+
+<sentence id="89" document_id="urn:cts:greekLit:tlg0008.tlg001.perseus-grc1" subdoc="13.45" span="οὐκ0:;2">
+  <word id="1" form="οὐκ" lemma="οὐ" postag="d--------" relation="AuxZ" head="4"/>
+  <word id="2" form="αἰσχροποιός" lemma="αἰσχροποιός" postag="a-s---fn-" relation="PNOM" head="4"/>
+  <word id="3" form=";" lemma="punc1" postag="u--------" relation="AuxK" head="0"/>
+  <word id="4" insertion_id="0003e" artificial="elliptic" relation="PRED" lemma="εἰμί" postag="v2spia---" form="εἶ" head="0"/>
+</sentence>
+
+```
+
+A transformation into nested XML looks like this:
+
+```xml
+
+<sentence id="89" document_id="urn:cts:greekLit:tlg0008.tlg001.perseus-grc1" subdoc="13.45" span="οὐκ0:;2">
+  <word id="3" form=";" lemma="punc1" postag="u--------" relation="AuxK" head="0"/>
+  <word id="4" insertion_id="0003e" artificial="elliptic" relation="PRED" lemma="εἰμί" postag="v2spia---" form="εἶ" head="0">
+    <word id="1" form="οὐκ" lemma="οὐ" postag="d--------" relation="AuxZ" head="4"/>
+    <word id="2" form="αἰσχροποιός" lemma="αἰσχροποιός" postag="a-s---fn-" relation="PNOM" head="4"/>
+  </word>
+</sentence>
+
+```
 
 ## Statistics on Vanessa Gorman's Greek treebank collection (nested tree format), 2020-02-16+01:00
 
@@ -109,7 +149,13 @@ S | W
 
 See the analysis on a [separate page](StatisticsTrees).
 
+## Degree of node, degree distribution, longest path
 
+See the pages:
+
+1. [Degree of node](DegreeNode)
+2. [Degree distribution](DegreeDistribution)
+3. [Longest path distribution](LongestPath)
 
 # Testing the Cambridge Grammar of Classical Greek (2019)
 
