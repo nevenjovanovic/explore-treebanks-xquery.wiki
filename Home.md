@@ -2,6 +2,8 @@
 
 The XML database uses linguistic annotations from [Vanessa Gorman's](https://history.unl.edu/vanessa-b-gorman) Greek treebank collection [Github repository](https://github.com/vgorman1/Greek-Dependency-Trees/tree/master/xml%20versions).
 
+Visualizations of sentences are here: [Gorman Trees – Perseids collections](https://perseids-publications.github.io/gorman-trees/aristotle-politics-book-2-bu2/1)
+
 Our exploration of Gorman's collection was structured around the following tasks:
 
 1. From the XML sources, create the database and get basic statistical information on the collection (such as word and sentence count, distribution of syntactic relations, lemmata and morphological categories)
