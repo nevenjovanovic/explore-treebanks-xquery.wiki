@@ -159,6 +159,8 @@ See the pages:
 
 # Testing the Cambridge Grammar of Classical Greek (2019)
 
+## Without graph properties
+
 CGCG 26.3 Most sentences (...) contain at least a predicate (nearly
 always a finite verb) and one or more obligatory constituents that belong to that predicate; together these make up the *sentence core*.
 
@@ -198,6 +200,64 @@ x- | 1 | 0%
 
 
 It turns out that the finite verbs (`v1, v2, v3`) make for 69% of all predicates – which is somewhat far from "nearly always", as claimed by the CGCG.
+
+## Using graph properties
+
+CGCG 26.20 Attributive genitives, adverbs and prepositional phrases serve as head of the noun phrase, always with the article.
+
+1. Attributive genitive as NP: [NPGenitiveAttr.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/NPGenitiveAttr.xq) (670 results)
+2. Adverbs as NP: [NPAdverb.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/NPAdverb.xq) (198 results)
+3. Prepositional phrases as NP: [NPPrepositionalPhrase.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/NPPrepositionalPhrase.xq) (1176 results)
+4. Analyze tree patterns of adverbs as NP: [NPAdverbPatterns.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/NPAdverbPatterns.xq)
+
+The last query returns configuration of relations:
+
+```xml
+
+<word relation="SBJ">
+  <word relation="AuxZ"/>
+  <word relation="AuxP"/>
+  <word relation="ATR"/>
+  <word relation="ATR"/>
+</word>
+<word relation="SBJ">
+  <word relation="ATR"/>
+  <word relation="ADV"/>
+  <word relation="AuxP"/>
+  <word relation="ATR"/>
+  <word relation="ATR"/>
+</word>
+<word relation="SBJ">
+  <word relation="ATR"/>
+  <word relation="ADV"/>
+  <word relation="AuxP"/>
+  <word relation="ATR"/>
+  <word relation="ATR"/>
+</word>
+<word relation="SBJ">
+  <word relation="ATR"/>
+  <word relation="ATR"/>
+  <word relation="AuxP"/>
+  <word relation="ATR"/>
+  <word relation="ATR"/>
+</word>
+<word relation="SBJ">
+  <word relation="AuxP"/>
+  <word relation="COORD"/>
+  <word relation="ATR_CO"/>
+  <word relation="ATR"/>
+  <word relation="ATR_CO"/>
+</word>
+<word relation="SBJ">
+  <word relation="AuxP"/>
+  <word relation="COORD"/>
+  <word relation="ATR_CO"/>
+  <word relation="ATR"/>
+  <word relation="ATR_CO"/>
+</word>
+
+```
+
 
 # Repeat existing research
 
