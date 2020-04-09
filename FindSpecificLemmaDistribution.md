@@ -2,7 +2,7 @@
 
 *The task:* we want to analyze distribution of lemmata such as γάρ or γε over Vanessa Gorman's XML collection of annotated sentences.
 
-*Materials and procedure:* Gorman's collection is transformed into the `grc-tb-g` XML database (see the section ["Create database" on the wiki home page](Home.md). Then we run some of the following XQuery scripts:
+*Materials and procedure:* Gorman's collection is transformed into the `grc-tb-g` XML database (see the section ["Create database" on the wiki home page](https://github.com/nevenjovanovic/explore-treebanks-xquery/wiki). Then we run some of the following XQuery scripts:
 
 1. [FindLemmaIndividual.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/FindLemmaIndividual.xq) to retrieve all occurrences of an individual lemma with names of documents in which it occurs
 2. [FindLemmataSpecific.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/FindLemmataSpecific.xq) to simply return all occurrences of a lemma, with a textual header reporting basic information about the database and date
@@ -13,6 +13,10 @@
 Produced by the script [FindLemmataSpecificDistribution.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/FindLemmataSpecificDistribution.xq).
 
 **NB** Of 153 documents in the database, there are 153 documents with γάρ, 140 documents with γε
+
+**Some observations** There are documents in which γε does not appear at all.
+
+The span of relative frequency for γάρ is 1.92-0.12, for γε it is 0.57-0.01.
 
 # Statistics on Vanessa Gorman's Greek treebank collection: lemma γάρ, 2020-04-09+02:00
 
