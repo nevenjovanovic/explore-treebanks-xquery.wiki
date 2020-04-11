@@ -51,7 +51,7 @@ Script name: analyzeSpecificLemmaRelationIndex.xq
 
 Relation | Count | Documents
 ---- | ---- | ---- 
- | 1 | polybius 10_1-10 bu1.xml
+(none given) | 1 | polybius 10_1-10 bu1.xml
 ADV | 3 | xen hell 3 bu1.xml; Antiphon 5 bu2.xml; plato apology.xml
 ATR | 10 | demosthenes 18 101-150 bu2.xml; Plut Alcib 1-17 bu1.xml; thuc 1 81-100 bu2.xml; antiphon 2 bu2.xml; Polybius 21_1-10 bu1.xml; xen cyr 8.8 bu1.xml; polybius 2_11-20 bu1.xml; plato apology.xml; plato apology.xml; plato apology.xml
 AuxP | 3 | antiphon 2 bu2.xml; thuc 1 21-40 bu4.xml; Aristotle Politics book 2 bu2.xml
